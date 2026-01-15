@@ -1,0 +1,5 @@
+Strategy,Final Equity ($),Sharpe,Max Drawdown (%)
+ML Only,56100.92,3.24,-2.0
+Sentiment Only,61416.09,2.93,-5.0
+Combined,57111.53,3.46,-2.0
+S&P 500,58170.63,2.49,-5.0
